@@ -1,4 +1,4 @@
-# 💻 松下 Let's note · OpenCore Hackintosh
+# 💻 PANASONIC CFLV8-1T · OpenCore Hackintosh
 
 **Intel Core i5-8365U · UHD Graphics 620 · Whiskey Lake · macOS Ventura 13 · OpenCore 1.0.x**
 
